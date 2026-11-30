@@ -26,6 +26,12 @@
 
 <title>Basic Login Application</title>
 
+<!-- Load Saved Theme -->
+<script>
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-bs-theme', savedTheme);
+</script>
+
 <?php /* Google Fonts - Roboto flex */ ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,4 +45,3 @@
 
 <?php /* Application Custom Styles */ ?>
 <link href="<?php echo BASE_URL; ?>/css/style.css?v=<?php echo filemtime(ROOT_PATH . '/css/style.css'); ?>" rel="stylesheet" type="text/css" />
-
