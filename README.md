@@ -58,16 +58,17 @@ Our goal was to develop an accessible application that helps users:
 
 ### User Features
 
-| Feature                | Functionality                                     |
-| ---------------------- | ------------------------------------------------- |
-| Account Management     | Registration, login, and credential management    |
-| Expense Management     | Add, edit, delete, search, and filter expenses    |
-| Recurring Expenses     | Manage recurring payments and payment frequencies |
-| Monthly Budgets        | Create, edit, view, and delete budgets            |
-| Budget Recommendations | View recommended spending limits                  |
-| Savings Goals          | Create, edit, delete, and track financial goals   |
-| Financial Dashboard    | View a personalized financial overview            |
-| Merchant Management    | Enter custom merchants when recording expenses    |
+| Feature                | Functionality                                        |
+| ---------------------- | ---------------------------------------------------- |
+| Account Management     | Registration, login, and credential management       |
+| Expense Management     | Add, edit, delete, search, and filter expenses       |
+| Recurring Expenses     | Manage recurring payments and payment frequencies    |
+| Monthly Budgets        | Create, edit, view, and delete budgets               |
+| Budget Recommendations | View recommended spending limits                     |
+| Savings Goals          | Create, edit, delete, and track financial goals      |
+| Financial Dashboard    | View a personalized financial overview               |
+| Merchant Management    | Enter custom merchants when recording expenses       |
+| Dark/Light Mode Toggle | Allows users to switch between light and dark themes |
 
 ### Administrator Features
 
